@@ -1,4 +1,4 @@
-# SimPlumbobs
+# Sims Plumbobs
 
 ![An image of the plumbobs from part 2](plumbobImage.png)
 
